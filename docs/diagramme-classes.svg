@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 900" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="inh" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto">
+      <path d="M0,0 L13,7 L0,14 z" fill="white" stroke="#111" stroke-width="1.5"/>
+    </marker>
+    <marker id="diamond" markerWidth="16" markerHeight="10" refX="0" refY="5" orient="auto">
+      <path d="M0,5 L8,0 L16,5 L8,10 z" fill="white" stroke="#111" stroke-width="1.5"/>
+    </marker>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <text x="650" y="30" text-anchor="middle" font-size="22" font-weight="bold">Diagramme de Classes - Domaine Métier</text>
+  <text x="650" y="55" text-anchor="middle" font-size="13" fill="#555">Gestion des Contrats d'Assurance · Elhassani Omayma</text>
+
+  <!-- Client -->
+  <rect x="50" y="100" width="220" height="130" rx="6" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+  <rect x="50" y="100" width="220" height="30" fill="#1e40af"/>
+  <text x="160" y="121" text-anchor="middle" font-size="15" font-weight="bold" fill="white">Client</text>
+  <line x1="50" y1="130" x2="270" y2="130" stroke="#1e40af"/>
+  <text x="60" y="150" font-size="12">- id : Long</text>
+  <text x="60" y="170" font-size="12">- nom : String</text>
+  <text x="60" y="190" font-size="12">- email : String</text>
+
+  <!-- ContratAssurance (abstract) -->
+  <rect x="500" y="100" width="280" height="220" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <rect x="500" y="100" width="280" height="30" fill="#15803d"/>
+  <text x="640" y="121" text-anchor="middle" font-size="15" font-weight="bold" fill="white" font-style="italic">ContratAssurance «abstract»</text>
+  <line x1="500" y1="130" x2="780" y2="130" stroke="#15803d"/>
+  <text x="510" y="150" font-size="12">- id : Long</text>
+  <text x="510" y="168" font-size="12">- dateSouscription : Date</text>
+  <text x="510" y="186" font-size="12">- statut : StatutContrat</text>
+  <text x="510" y="204" font-size="12">- dateValidation : Date</text>
+  <text x="510" y="222" font-size="12">- montantCotisation : double</text>
+  <text x="510" y="240" font-size="12">- dureeContrat : int (en mois)</text>
+  <text x="510" y="258" font-size="12">- tauxCouverture : double</text>
+  <text x="510" y="280" font-size="12" fill="#15803d">+ client : Client</text>
+  <text x="510" y="298" font-size="12" fill="#15803d">+ paiements : List&lt;Paiement&gt;</text>
+
+  <!-- Paiement -->
+  <rect x="990" y="100" width="260" height="170" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <rect x="990" y="100" width="260" height="30" fill="#b45309"/>
+  <text x="1120" y="121" text-anchor="middle" font-size="15" font-weight="bold" fill="white">Paiement</text>
+  <line x1="990" y1="130" x2="1250" y2="130" stroke="#b45309"/>
+  <text x="1000" y="150" font-size="12">- id : Long</text>
+  <text x="1000" y="170" font-size="12">- date : Date</text>
+  <text x="1000" y="190" font-size="12">- montant : double</text>
+  <text x="1000" y="210" font-size="12">- type : TypePaiement</text>
+  <text x="1000" y="240" font-size="12" fill="#b45309">+ contratAssurance : ContratAssurance</text>
+
+  <!-- ContratAutomobile -->
+  <rect x="220" y="450" width="270" height="160" rx="6" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+  <rect x="220" y="450" width="270" height="30" fill="#be185d"/>
+  <text x="355" y="471" text-anchor="middle" font-size="14" font-weight="bold" fill="white">ContratAssuranceAutomobile</text>
+  <line x1="220" y1="480" x2="490" y2="480" stroke="#be185d"/>
+  <text x="230" y="500" font-size="12">- numeroImmatriculation : String</text>
+  <text x="230" y="520" font-size="12">- marqueVehicule : String</text>
+  <text x="230" y="540" font-size="12">- modeleVehicule : String</text>
+
+  <!-- ContratHabitation -->
+  <rect x="525" y="450" width="270" height="170" rx="6" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+  <rect x="525" y="450" width="270" height="30" fill="#be185d"/>
+  <text x="660" y="471" text-anchor="middle" font-size="14" font-weight="bold" fill="white">ContratAssuranceHabitation</text>
+  <line x1="525" y1="480" x2="795" y2="480" stroke="#be185d"/>
+  <text x="535" y="500" font-size="12">- typeLogement : TypeLogement</text>
+  <text x="535" y="520" font-size="12">- adresseLogement : String</text>
+  <text x="535" y="540" font-size="12">- superficie : double</text>
+
+  <!-- ContratSante -->
+  <rect x="830" y="450" width="270" height="170" rx="6" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+  <rect x="830" y="450" width="270" height="30" fill="#be185d"/>
+  <text x="965" y="471" text-anchor="middle" font-size="14" font-weight="bold" fill="white">ContratAssuranceSante</text>
+  <line x1="830" y1="480" x2="1100" y2="480" stroke="#be185d"/>
+  <text x="840" y="500" font-size="12">- niveauCouverture : NiveauCouverture</text>
+  <text x="840" y="520" font-size="12">- nombrePersonnesCouvertes : int</text>
+
+  <!-- Enums -->
+  <rect x="50" y="450" width="160" height="120" rx="6" fill="#e0e7ff" stroke="#4338ca" stroke-width="2"/>
+  <rect x="50" y="450" width="160" height="28" fill="#4338ca"/>
+  <text x="130" y="469" text-anchor="middle" font-size="13" font-weight="bold" fill="white">«enum» StatutContrat</text>
+  <text x="60" y="495" font-size="11">EN_COURS</text>
+  <text x="60" y="513" font-size="11">VALIDE</text>
+  <text x="60" y="531" font-size="11">RESILIE</text>
+
+  <rect x="50" y="700" width="200" height="120" rx="6" fill="#e0e7ff" stroke="#4338ca" stroke-width="2"/>
+  <rect x="50" y="700" width="200" height="28" fill="#4338ca"/>
+  <text x="150" y="719" text-anchor="middle" font-size="13" font-weight="bold" fill="white">«enum» TypePaiement</text>
+  <text x="60" y="745" font-size="11">MENSUALITE</text>
+  <text x="60" y="763" font-size="11">PAIEMENT_ANNUEL</text>
+  <text x="60" y="781" font-size="11">PAIEMENT_EXCEPTIONNEL</text>
+
+  <rect x="450" y="700" width="200" height="120" rx="6" fill="#e0e7ff" stroke="#4338ca" stroke-width="2"/>
+  <rect x="450" y="700" width="200" height="28" fill="#4338ca"/>
+  <text x="550" y="719" text-anchor="middle" font-size="13" font-weight="bold" fill="white">«enum» TypeLogement</text>
+  <text x="460" y="745" font-size="11">APPARTEMENT</text>
+  <text x="460" y="763" font-size="11">MAISON</text>
+  <text x="460" y="781" font-size="11">LOCAL_COMMERCIAL</text>
+
+  <rect x="850" y="700" width="200" height="120" rx="6" fill="#e0e7ff" stroke="#4338ca" stroke-width="2"/>
+  <rect x="850" y="700" width="200" height="28" fill="#4338ca"/>
+  <text x="950" y="719" text-anchor="middle" font-size="13" font-weight="bold" fill="white">«enum» NiveauCouverture</text>
+  <text x="860" y="745" font-size="11">BASIQUE</text>
+  <text x="860" y="763" font-size="11">INTERMEDIAIRE</text>
+  <text x="860" y="781" font-size="11">PREMIUM</text>
+
+  <!-- Associations -->
+  <!-- Client 1 ---- * ContratAssurance -->
+  <line x1="270" y1="165" x2="500" y2="200" stroke="#111" stroke-width="2" marker-start="url(#diamond)"/>
+  <text x="290" y="155" font-size="11">1</text>
+  <text x="480" y="195" font-size="11">*</text>
+  <text x="350" y="175" font-size="11" fill="#111">souscrit</text>
+
+  <!-- ContratAssurance 1 ---- * Paiement -->
+  <line x1="780" y1="210" x2="990" y2="210" stroke="#111" stroke-width="2" marker-start="url(#diamond)"/>
+  <text x="790" y="205" font-size="11">1</text>
+  <text x="975" y="205" font-size="11">*</text>
+  <text x="860" y="200" font-size="11" fill="#111">contient</text>
+
+  <!-- Inheritance -->
+  <line x1="355" y1="450" x2="600" y2="320" stroke="#111" stroke-width="2" marker-end="url(#inh)"/>
+  <line x1="660" y1="450" x2="660" y2="320" stroke="#111" stroke-width="2" marker-end="url(#inh)"/>
+  <line x1="965" y1="450" x2="720" y2="320" stroke="#111" stroke-width="2" marker-end="url(#inh)"/>
+
+  <text x="640" y="385" font-size="11" fill="#666" font-style="italic">extends (SINGLE_TABLE)</text>
+</svg>
