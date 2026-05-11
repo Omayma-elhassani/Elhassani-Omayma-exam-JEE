@@ -8,9 +8,7 @@ import ma.elhassani.omayma.assurance.enums.TypePaiement;
 import javax.persistence.*;
 import java.util.Date;
 
-/**
- * Entité Paiement - un paiement associé à un contrat d'assurance.
- */
+
 @Entity
 @Data @NoArgsConstructor @AllArgsConstructor
 public class Paiement {

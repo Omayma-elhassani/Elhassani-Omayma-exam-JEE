@@ -8,9 +8,7 @@ import ma.elhassani.omayma.assurance.enums.TypeLogement;
 
 import javax.persistence.*;
 
-/**
- * Contrat d'assurance habitation.
- */
+
 @Entity
 @DiscriminatorValue("HABITATION")
 @Data @NoArgsConstructor @AllArgsConstructor

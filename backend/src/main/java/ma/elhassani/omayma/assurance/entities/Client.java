@@ -8,9 +8,7 @@ import lombok.NoArgsConstructor;
 import javax.persistence.*;
 import java.util.List;
 
-/**
- * Entité Client - représente un client qui peut souscrire plusieurs contrats d'assurance.
- */
+
 @Entity
 @Data @NoArgsConstructor @AllArgsConstructor
 public class Client {

@@ -15,10 +15,6 @@ import java.util.Date;
 import java.util.List;
 import java.util.stream.Stream;
 
-/**
- * Application principale - Gestion des Contrats d'Assurance
- * Examen JEE - ENSET 2026 - Elhassani Omayma
- */
 @SpringBootApplication
 public class AssuranceBackendApplication {
 
@@ -26,9 +22,7 @@ public class AssuranceBackendApplication {
         SpringApplication.run(AssuranceBackendApplication.class, args);
     }
 
-    /**
-     * CommandLineRunner pour tester la couche DAO en peuplant la base avec des données de test.
-     */
+
     @Bean
     CommandLineRunner commandLineRunner(
             ClientRepository clientRepository,

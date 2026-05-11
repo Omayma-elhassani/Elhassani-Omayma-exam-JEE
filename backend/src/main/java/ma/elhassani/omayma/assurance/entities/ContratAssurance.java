@@ -10,10 +10,7 @@ import javax.persistence.*;
 import java.util.Date;
 import java.util.List;
 
-/**
- * Entité abstraite ContratAssurance - super-classe des 3 types de contrats.
- * Stratégie SINGLE_TABLE : une seule table avec une colonne discriminante TYPE_CONTRAT.
- */
+
 @Entity
 @Inheritance(strategy = InheritanceType.SINGLE_TABLE)
 @DiscriminatorColumn(name = "TYPE_CONTRAT", discriminatorType = DiscriminatorType.STRING, length = 20)

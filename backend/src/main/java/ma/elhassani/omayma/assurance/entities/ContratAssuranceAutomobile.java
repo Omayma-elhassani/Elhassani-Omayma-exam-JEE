@@ -8,9 +8,7 @@ import lombok.EqualsAndHashCode;
 import javax.persistence.DiscriminatorValue;
 import javax.persistence.Entity;
 
-/**
- * Contrat d'assurance automobile.
- */
+
 @Entity
 @DiscriminatorValue("AUTO")
 @Data @NoArgsConstructor @AllArgsConstructor

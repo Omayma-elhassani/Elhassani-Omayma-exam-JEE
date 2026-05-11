@@ -8,9 +8,7 @@ import ma.elhassani.omayma.assurance.enums.NiveauCouverture;
 
 import javax.persistence.*;
 
-/**
- * Contrat d'assurance santé.
- */
+
 @Entity
 @DiscriminatorValue("SANTE")
 @Data @NoArgsConstructor @AllArgsConstructor
